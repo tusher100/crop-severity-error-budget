@@ -1,5 +1,5 @@
 """Maize error budget: network error, rater noise and disease change with 95% intervals (bootstrap of field-days), expert against network,
-and the gain from knowing the mean change of the other years (Fig. 12b, last column of Table 8, Sections 3.2 to 3.4).
+and the gain from knowing the mean change of the other years (Fig. 12b, last column of Table 9, Sections 3.2 to 3.4).
 The paper uses the values with rater offsets removed ("rater noise removed", 0.38).
 Usage: python maize/error_budget_intervals.py <path to uav4slb>
 """
