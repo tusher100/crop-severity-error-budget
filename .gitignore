@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+out/
+uav4slb/
+*.pt
+*.npz
+.ipynb_checkpoints/

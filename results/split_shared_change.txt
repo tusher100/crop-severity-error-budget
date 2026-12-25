@@ -1,0 +1,9 @@
+7 days: n=5328 field-days=14 noise=0.38 | change all 2.46 plot-level -0.11 | model all 0.34 plot-level 0.27
+   RMSE vs later score, AI (EVA-02): as is 1.99, + other years mean change 1.40, + true field change 0.96
+   RMSE vs later score, expert: as is 1.79, + other years mean change 1.21, + true field change 0.80
+10 days: n=8342 field-days=15 noise=0.38 | change all 4.05 plot-level 0.05 | model all 0.60 plot-level 0.32
+   RMSE vs later score, AI (EVA-02): as is 2.21, + other years mean change 1.25, + true field change 1.17
+   RMSE vs later score, expert: as is 2.19, + other years mean change 1.29, + true field change 0.90
+14 days: n=3125 field-days=6 noise=0.38 | change all 17.87 plot-level 0.57 | model all 1.67 plot-level 0.19
+   RMSE vs later score, AI (EVA-02): as is 3.21, + other years mean change 2.83, + true field change 1.64
+   RMSE vs later score, expert: as is 4.32, + other years mean change 3.60, + true field change 1.15

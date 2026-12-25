@@ -1,0 +1,29 @@
+7 days | change left after removing: season+field mean 0.29, field-day mean -0.11, field-day x scoring group -0.15 | AI (EVA) centred the same way: 0.26 0.22
+   pairs 64 RMSE no update 2.01, own group change 0.92, other group change 1.17 | SD of difference in shift 0.68
+    year field       date                       set    n  shift   lvl  gap
+0   2023    G3 2023-07-19                 0719|0726  307  -1.01  6.91  7.0
+1   2023    G3 2023-07-20                 0720|0726  330  -0.62  7.08  6.0
+3   2024   B7A 2024-07-11       0701|0711|0718|0727   65  -0.91  7.49  7.0
+5   2024   C6B 2024-07-11       0701|0711|0718|0727  128  -0.94  7.69  7.0
+8   2025   C10 2025-06-30  0630|0703|0708|0714|0718  227  -0.57  8.13  8.0
+10  2025   C10 2025-06-30       0630|0707|0711|0719  390  -1.11  6.76  7.0
+12  2025   C10 2025-07-01       0701|0708|0711|0719  171  -0.88  6.25  7.0
+13  2025   C10 2025-07-02       0702|0708|0711|0719   80  -1.17  6.24  6.0
+15  2025   C10 2025-07-08  0630|0703|0708|0714|0718  227  -0.91  7.56  6.0
+16  2025   C10 2025-07-11       0630|0707|0711|0719  390  -2.17  5.30  8.0
+17  2025   C10 2025-07-11       0701|0708|0711|0719  171  -2.18  5.44  8.0
+19  2025   C10 2025-07-11       0702|0708|0711|0719   80  -2.12  5.04  8.0
+21  2025   C10 2025-07-11            0707|0711|0719   25  -1.80  5.72  8.0
+23  2025   C10 2025-07-11                 0711|0719  108  -2.39  5.40  8.0
+24  2025   C7B 2025-06-30       0630|0708|0713|0718  232  -0.40  7.95  8.0
+27  2025   C7B 2025-07-01       0701|0707|0710|0719  352  -1.09  6.80  6.0
+29  2025   C7B 2025-07-04       0630|0704|0710|0718  379  -0.72  6.16  6.0
+30  2025   C7B 2025-07-04       0630|0704|0711|0718   68  -0.77  6.94  7.0
+31  2025   C7B 2025-07-10       0630|0704|0710|0718  379  -1.76  5.45  8.0
+32  2025   C7B 2025-07-10            0630|0710|0718  321  -2.17  5.68  8.0
+33  2025   C7B 2025-07-10            0701|0710|0718  795  -2.52  5.41  8.0
+35  2025   C7B 2025-07-11       0630|0704|0711|0718   68  -1.10  6.17  7.0
+10 days | change left after removing: season+field mean 0.37, field-day mean 0.05, field-day x scoring group 0.03 | AI (EVA) centred the same way: 0.31 0.30
+   pairs 74 RMSE no update 2.23, own group change 1.16, other group change 1.25 | SD of difference in shift 0.53
+14 days | change left after removing: season+field mean 0.62, field-day mean 0.56, field-day x scoring group 0.55 | AI (EVA) centred the same way: 0.19 0.19
+   pairs 2 RMSE no update 2.60, own group change 0.90, other group change 1.09 | SD of difference in shift 0.61
